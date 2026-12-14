@@ -1,13 +1,13 @@
 #import <Foundation/Foundation.h>
 
-@interface GPBExtensionDescriptor : NSObject<NSCopying>
+@interface GPBExtensionDescriptor : NSObject
 - (Class)msgClass;
 @end
 
 NS_ASSUME_NONNULL_BEGIN
 
 __attribute__((objc_subclassing_restricted))
-@implementation GPBExtensionDescriptor : NSObject<NSCopying>
+@implementation GPBExtensionDescriptor
 
 + (instancetype)message;
 + (nullable instancetype)parseFromData:(NSData *)data error:(NSError **)errorPtr;
