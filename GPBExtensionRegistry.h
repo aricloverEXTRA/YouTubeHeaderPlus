@@ -13,7 +13,7 @@ __attribute__((objc_subclassing_restricted))
 @interface GPBExtensionRegistry : NSObject <NSCopying, GPBExtensionRegistry>
 - (void)addExtension:(GPBExtensionDescriptor *)extension;
 - (void)addExtensions:(GPBExtensionRegistry *)registry;
-- (GPBExtensionDescriptor *)extensionForDescriptor:(GPBDescriptor *)descriptor fieldNumber:(NSInteger)fieldNumber;
++ (GPBExtensionRegistry *)globalExtensionRegistry;
 @end
 
 NS_ASSUME_NONNULL_END
