@@ -1,6 +1,7 @@
 #import <Foundation/Foundation.h>
 
 #import "GPBRuntimeTypes.h"
+#import "GPBExtensionDescriptor.h"
 
 @class GPBEnumDescriptor;
 @class GPBFieldDescriptor;
