@@ -1,4 +1,4 @@
-#import <Foundation/NSObject.h>
+#import <Foundation/Foundation.h>
 
 @interface GPBExtensionDescriptor : NSObject
 @property (nonatomic, copy, readonly) NSString *singletonName;
