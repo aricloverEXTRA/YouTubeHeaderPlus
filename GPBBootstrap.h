@@ -1,4 +1,4 @@
-#import <stdint.h>
+#include <stdint.h>
 
 #ifndef GPBOBJC_SKIP_MESSAGE_TEXTFORMAT_EXTRAS
 #define GPBOBJC_SKIP_MESSAGE_TEXTFORMAT_EXTRAS 0
