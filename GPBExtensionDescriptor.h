@@ -1,4 +1,9 @@
-#import <Foundation/NSObject.h>
+#import <Foundation/Foundation.h>
+#import "GPBRuntimeTypes.h"
+
+@class GPBEnumDescriptor;
+
+NS_ASSUME_NONNULL_BEGIN
 
 __attribute__((objc_subclassing_restricted))
 @interface GPBExtensionDescriptor : NSObject<NSCopying>
