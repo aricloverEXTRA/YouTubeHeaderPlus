@@ -13,6 +13,8 @@
 - (YTSingleVideo *)singleVideo;
 - (YTSingleVideo *)videoData;
 - (NSArray <MLFormat *> *)selectableVideoFormats;
+- (MLFormat *)selectedVideoFormat;
+- (void)setVideoFormatConstraint:(id <MLVideoFormatConstraint>)constraint;
 - (BOOL)isMuted;
 - (void)playerRateDidChange:(float)rate;
 - (void)setMuted:(BOOL)muted;

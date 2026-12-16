@@ -5,5 +5,6 @@
 @interface ELMComponent : NSObject
 - (ELMNodeController *)materializedInstance;
 - (ELMComponent *)owningComponent;
-- (NSString *)templateURI;
+- (NSString *)key;
+- (NSString *)templateURI; // ~19+
 @end
