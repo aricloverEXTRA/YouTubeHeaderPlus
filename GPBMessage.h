@@ -64,7 +64,10 @@ CF_EXTERN_C_END
 + (nullable instancetype)parseFromData:(NSData *)data;
 @end
 
-// Legacy compatibility: GPBUnknownFieldSet was renamed to GPBUnknownFields
-typedef GPBUnknownFields GPBUnknownFieldSet;
+// GPBUnknownFieldSet is the legacy protobuf class declared in
+// GPBUnknownFieldSet.h. Do not add a typedef alias to GPBUnknownFields here:
+// Objective-C cannot have a class and a typedef with the same name, and the
+// circular GPB imports put both headers in the same translation unit.
+// Modern code uses GPBUnknownFields directly; legacy code uses the real class.
 
 NS_ASSUME_NONNULL_END
